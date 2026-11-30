@@ -21,8 +21,14 @@ occurrences in `index.html`:
 https://chromewebstore.google.com/detail/pitchpilot/mjclkechmmbnlagclaphacbkkccaaoao
 ```
 
-If the LemonSqueezy checkout URL changes, update the two
-occurrences (hero + pricing).
+LemonSqueezy checkout links in `index.html`. Each one must pin its variant with
+`enabled=`: the product URL without it shows both the $19 and the $0 trial
+variant.
+
+- Pro, $19 (hero, Free/Pro spotlight card, pricing):
+  `https://ylstudio.lemonsqueezy.com/checkout/buy/7671ad48-662f-428f-888b-9288be978c62?enabled=1619694&media=0`
+- 7-day Pro trial, $0 (hero, pricing):
+  `https://ylstudio.lemonsqueezy.com/checkout/buy/c374a86a-19e5-4054-92c6-611a50ff4800?enabled=2391357`
 
 ## Media
 
