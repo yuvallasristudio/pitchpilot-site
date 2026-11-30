@@ -21,29 +21,20 @@ occurrences in `index.html`:
 https://chromewebstore.google.com/detail/pitchpilot/mjclkechmmbnlagclaphacbkkccaaoao
 ```
 
-If the LemonSqueezy checkout URL changes, update the two
-occurrences (hero + pricing).
+LemonSqueezy checkout links in `index.html`. Each one must pin its variant with
+`enabled=`: the product URL without it shows both the $19 and the $0 trial
+variant.
+
+- Pro, $19 (hero, Free/Pro spotlight card, pricing):
+  `https://ylstudio.lemonsqueezy.com/checkout/buy/7671ad48-662f-428f-888b-9288be978c62?enabled=1619694&media=0`
+- 7-day Pro trial, $0 (hero, pricing):
+  `https://ylstudio.lemonsqueezy.com/checkout/buy/c374a86a-19e5-4054-92c6-611a50ff4800?enabled=2391357`
 
 ## Media
 
 Images and the demo video live in `assets/` (web-optimized). Raw source
 files go in `media/`, which is git-ignored — re-export from there with
 `cwebp` / `ffmpeg` when screenshots change.
-
-## Black Friday 2026 (temporary — revert after the sale)
-
-Sale: 20% off Pro with LemonSqueezy discount code `BF20` ($19 → $15.20).
-
-- **Auto-expiry:** the promo hides itself on Dec 1, 2026 00:00 PT
-  (`Date.parse(...)` in the `<head>` of `index.html`) and the page falls back
-  to regular pricing. Change that date to extend or end the sale early.
-- **What's temporary:** everything between `<!-- BLACK FRIDAY -->` and
-  `<!-- /BLACK FRIDAY -->` in `index.html`, the `bf-off` classes on the
-  regular-price elements, and the whole `assets/bf/` folder.
-- **Clean revert:** the promo is a single commit — "Add Black Friday 2026
-  promo" — so `git revert <that commit>` removes it (the git tag
-  `black-friday-2026` points at it). The reel and Free/Pro cards added
-  alongside it are permanent and stay.
 
 ## Backlog
 
