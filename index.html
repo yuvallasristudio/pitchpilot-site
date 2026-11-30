@@ -43,6 +43,12 @@
             "name": "Pro, one-time lifetime license",
             "price": "19",
             "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "7-day Pro trial",
+            "price": "0",
+            "priceCurrency": "USD"
           }
         ],
         "publisher": {
@@ -67,6 +73,14 @@
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "Yes. PitchPilot detects the key of the song on supported chord sites and transposes every chord in one click, without changing the lyrics. Transposing is free."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is there a free trial of Pro?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Get a free 7-day Pro trial key by email, no payment needed. When it ends, the transposer stays free and you can upgrade to Pro for $19, one-time."
             }
           },
           {
@@ -492,6 +506,33 @@
       transform: translateY(-1px);
     }
 
+    .tier-cta-trial {
+      display: block;
+      margin-top: 0.6rem;
+      padding: 0.7rem 1rem;
+      border: 1px solid var(--accent);
+      border-radius: 10px;
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 0.9rem;
+      text-align: center;
+      transition: background 0.2s;
+    }
+
+    .tier-cta-trial:hover { background: rgba(33,150,243,0.12); }
+
+    .tier-trial-note {
+      margin-top: 0.45rem;
+      font-size: 0.75rem;
+      color: var(--muted);
+    }
+
+    .hero-note {
+      margin: 1rem auto 0 !important;
+      font-size: 0.85rem !important;
+      color: var(--muted);
+    }
+
     .feature-card .feature-tag {
       display: inline-block;
       margin-left: 0.4rem;
@@ -698,7 +739,11 @@
       <a class="btn-secondary" href="https://ylstudio.lemonsqueezy.com/checkout/buy/7671ad48-662f-428f-888b-9288be978c62?enabled=1619694&amp;media=0">
         🎤 Unlock Pro — $19.00
       </a>
+      <a class="btn-secondary" href="https://ylstudio.lemonsqueezy.com/checkout/buy/c374a86a-19e5-4054-92c6-611a50ff4800?enabled=2391357">
+        🎁 Start 7-day free trial
+      </a>
     </div>
+    <p class="hero-note">Pro trial: free trial key sent by email, no payment needed.</p>
   </section>
 
   <!-- Screenshot -->
@@ -871,6 +916,10 @@
           <a class="tier-cta" href="https://ylstudio.lemonsqueezy.com/checkout/buy/7671ad48-662f-428f-888b-9288be978c62?enabled=1619694&amp;media=0">
             Unlock Pro →
           </a>
+          <a class="tier-cta-trial" href="https://ylstudio.lemonsqueezy.com/checkout/buy/c374a86a-19e5-4054-92c6-611a50ff4800?enabled=2391357">
+            Start 7-day free trial
+          </a>
+          <div class="tier-trial-note">Free trial key by email · no payment needed</div>
         </div>
 
       </div>
@@ -889,6 +938,10 @@
       <details>
         <summary>Is there a Chrome extension that transposes chords automatically?</summary>
         <p>Yes. PitchPilot detects the key of the song on supported chord sites and transposes every chord in one click, without changing the lyrics. Transposing is free.</p>
+      </details>
+      <details>
+        <summary>Is there a free trial of Pro?</summary>
+        <p>Yes. Get a free 7-day Pro trial key by email, no payment needed. When it ends, the transposer stays free and you can upgrade to Pro for $19, one-time.</p>
       </details>
       <details>
         <summary>Which chord sites does PitchPilot work on?</summary>

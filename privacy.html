@@ -28,7 +28,7 @@
   <div class="wrap">
     <nav><a href="index.html">← Back to PitchPilot</a> · <a href="terms.html">Terms of Service</a> · <a href="refund.html">Refund Policy</a></nav>
     <h1>Privacy Policy</h1>
-    <p class="meta">Last updated: April 2026</p>
+    <p class="meta">Last updated: November 2026</p>
 
     <p>PitchPilot ("the Extension") is a browser extension that analyzes your vocal range and helps you transpose songs. This policy explains what data we collect and how we use it.</p>
 
@@ -36,12 +36,13 @@
     <ul>
       <li><strong>Microphone audio:</strong> Processed locally in your browser in real time to detect pitch. Audio is never recorded, stored, or transmitted to any server.</li>
       <li><strong>License key:</strong> Stored locally in your browser's storage to validate your purchase. Validated against LemonSqueezy's API servers.</li>
+      <li><strong>Pro trial marker:</strong> When you activate a free Pro trial key, the Extension saves a hashed trial marker (a SHA-256 hash of the key and the date it was first used, never the raw key) in Chrome sync storage, so it follows your Chrome account and prevents repeat trials. It is synced by your browser like other extension settings and is never sent to us.</li>
       <li><strong>Extension settings:</strong> Theme preference, feature toggles, and voice-only mode are stored locally in your browser.</li>
     </ul>
 
     <h2>Data We Do Not Collect</h2>
     <ul>
-      <li>We do not collect personal information such as your name or email address.</li>
+      <li>The Extension itself does not collect personal information such as your name or email address.</li>
       <li>We do not track your browsing history or the pages you visit.</li>
       <li>We do not store or transmit your voice or audio data.</li>
       <li>We do not use cookies or analytics.</li>
@@ -49,12 +50,13 @@
 
     <h2>Third-Party Services</h2>
     <p>License key validation is handled by <a href="https://www.lemonsqueezy.com" target="_blank">LemonSqueezy</a>. When you activate or validate a license key, your key is sent to LemonSqueezy's API. Please refer to <a href="https://www.lemonsqueezy.com/privacy" target="_blank">LemonSqueezy's Privacy Policy</a> for details on how they handle that data.</p>
+    <p>The free 7-day Pro trial is ordered through the LemonSqueezy checkout. The trial checkout collects your email address so LemonSqueezy can send you the trial key. No payment details are required. That email is handled by LemonSqueezy as described in their Privacy Policy.</p>
 
     <h2>Permissions</h2>
     <ul>
       <li><strong>Microphone:</strong> Used solely for real-time pitch detection. No audio is recorded or sent anywhere.</li>
       <li><strong>Active Tab:</strong> Used to read chord information from the current page and apply transpositions.</li>
-      <li><strong>Storage:</strong> Used to save your settings and license key locally on your device.</li>
+      <li><strong>Storage:</strong> Used to save your settings and license key locally on your device, and the hashed Pro trial marker in Chrome sync storage.</li>
     </ul>
 
     <h2>Changes to This Policy</h2>
